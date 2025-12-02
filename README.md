@@ -178,10 +178,6 @@
             <p>Today, as the sun sets on our shared dreams, I kneel before you—not just in body, but in soul. Will you join me in this grand adventure, hand in hand, heart to heart?</p>
             <p>And now, to make this moment even more magical, let's play a little game of love...</p>
         </div>
-        <div class="photos">
-            <img src="photo 1" alt="Memory 1">
-            <img src="photo 2" alt="Memory 2">
-            <img src="photo 3" alt="Memory 3">
         </div>
         <div class="heart">❤️</div>
         <div class="quiz">
